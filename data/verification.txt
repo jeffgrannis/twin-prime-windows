@@ -1,0 +1,38 @@
+First two twin centers divisible by 42: [42, 420]
+   84 excluded by 85 = 5 x 17
+  126 excluded by 125 = 5 x 25
+  168 excluded by 169 = 13 x 13
+  210 excluded by 209 = 11 x 19
+  252 excluded by 253 = 11 x 23
+  294 excluded by 295 = 5 x 59
+  336 excluded by 335 = 5 x 67
+  378 excluded by 377 = 13 x 29
+  n=42: coefficients of twice the label on each side = (1, 1)
+  n=420: coefficients of twice the label on each side = (-1, -1)
+
+109,153 real candidates and 6,273 prime samples
+Real maximum at 421/4, leading prime samples at 107 then 103.
+       x               G(x)       log-slope before       after
+  103.00     2.363431895123        0.673702413    -0.011307712
+  104.75     2.365856827503        0.352340296     0.057370999
+  105.25     2.366130023252        0.057370999    -0.237128905
+  107.00     2.364867840866        0.123725538    -0.553883583
+
+G(107) - G(103)   0.001435945743
+419 alone         -0.000649626381
+421 alone         0.000753790534
+Both together     0.000104164153 (7.254045%)
+All other primes  0.001331781590
+
+   m       4m     slopes at (4m+1)/4    G(m+2) - G(m-2)
+   105      420    0.057371  -0.237129     0.001435945743
+  2205     8820   -0.821921  -0.918651    -0.001548661423
+  4515    18060    0.413198   0.340265     0.000543562192
+  8295    33180   -0.470188  -0.527335    -0.000236369052
+ 22785    91140    1.299612   1.261783     0.000227948649
+ 32235   128940   -0.566285  -0.599055    -0.000057677464
+ 37275   149100    0.015646  -0.015205     0.000011694262
+ 54495   217980    0.308893   0.282565     0.000022479927
+Right-corner local maxima at m = [105, 37275]
+Larger upper sample at m = [105, 4515, 22785, 37275, 54495]
+All checks passed.

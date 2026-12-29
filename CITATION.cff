@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the working note and identify the commit you used."
+title: "Twin-prime windows"
+version: "1.0"
+authors:
+  - family-names: "Grannis"
+    given-names: "Jeff"
+repository-code: "https://github.com/jeffgrannis/twin-prime-windows"
+preferred-citation:
+  type: report
+  title: "Why 420?"
+  authors:
+    - family-names: "Grannis"
+      given-names: "Jeff"
+  version: "1.0"
+  year: 2026
+  month: 12
+  url: "https://github.com/jeffgrannis/twin-prime-windows/blob/main/Why_420.md"
